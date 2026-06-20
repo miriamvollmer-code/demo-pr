@@ -11,7 +11,7 @@ Hier wird gezeigt, wie man Änderungen in einem Team vorschlägt und überprüft
 1. Repository klonen
 2. Einen neuen Branch erstellen
 3. Änderungen vornehmen
-4. Pull Request öffen
+4. Pull Request öffnen
 5. Review abwarten
 6. Merge durchführen
 
